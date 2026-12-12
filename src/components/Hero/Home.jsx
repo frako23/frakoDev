@@ -34,10 +34,10 @@ const Home = () => {
           <p className="section-copy hero-copy">
             I&apos;m a full stack web developer with a background in marketing and
             sales, which lets me design tools that are useful, legible, and
-            grounded in business reality. I currently lead IT development at
-            Atenas Grupo Consultor, coordinating cross-functional work and
-            building with TypeScript, React, Python, Flask, SQL, Figma,
-            WordPress, and Elementor.
+            grounded in business reality. I currently work as Principal Tax
+            Systems Engineer at Somos Midaz, building a SaaS platform that
+            digitizes tax compliance and business operations for SMBs in
+            Venezuela with NestJS, Next.js, PostgreSQL, and AI agents.
           </p>
 
           <div className="hero-actions">

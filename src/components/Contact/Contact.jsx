@@ -21,7 +21,7 @@ const Contact = () => {
                 <div className="details">
                   <span>IN TOUCH</span>
                   <h1>Francisco Orozco</h1>
-                  <p>IT Development Lead & Full Stack Developer</p>
+                  <p>Principal Tax Systems Engineer & Full Stack Developer</p>
                   <p>
                     I am available for freelance projects or full-time
                     opportunities. Connect with me via and let&apos;s talk.

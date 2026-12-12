@@ -27,6 +27,14 @@ const ResumeApi = [
 
   // Experience as a developer (most recent first)
   {
+    id: 26,
+    category: "experience",
+    year: "Somos Midaz (Aug 2026 - Present)",
+    title: "Principal Tax Systems Engineer",
+    desc: "Develop the product ecosystem of Midaz, a SaaS platform that digitizes tax compliance and business operations for SMBs in Venezuela. Built the payroll module in compliance with Venezuelan labor law (LOTTT), covering benefits, withholdings, and automated accounting, reducing errors by 30%. Developed purchasing, accounting, treasury, and service management features with NestJS, Next.js, and PostgreSQL, and contributed to the company's training platform, task management tool, and support system. Strengthened security and quality through automated testing and spec-driven development, and integrated AI through an internal agent and an MCP server.",
+    rate: "5.00/5",
+  },
+  {
     id: 4,
     category: "experience",
     year: "Atenas Grupo Consultor (Jan 2025 - Nov 2025)",

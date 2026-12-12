@@ -26,7 +26,7 @@ const Header = ({ theme, onToggleTheme }) => {
             <span className="logo-mark">FR</span>
             <span className="logo-copy">
               <strong>Francisco Orozco</strong>
-              <small>IT Development Lead</small>
+              <small>Principal Tax Systems Engineer</small>
             </span>
           </a>
 
