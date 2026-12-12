@@ -139,7 +139,35 @@ const ResumeApi = [
     rate: "4.75/5",
   },
 
-  // Certifications - AI (2026, most recent first)
+  // Certifications (2026, most recent first)
+  {
+    id: 27,
+    category: "certification",
+    year: "Udemy (Nov 2026)",
+    title: "AI Leader: Generative AI & Agentic AI for Leaders & Founders",
+    desc: "Generative AI and agentic AI from a leadership perspective: strategy, use cases, and adoption for leaders and founders.",
+  },
+  {
+    id: 28,
+    category: "certification",
+    year: "Udemy (Nov 2026)",
+    title: "System Design Masterclass",
+    desc: "System design taught by FAANG insiders: scalable architectures, distributed systems, and design trade-offs.",
+  },
+  {
+    id: 29,
+    category: "certification",
+    year: "Udemy (Nov 2026)",
+    title: "AI Coder: Complete Claude Code & Coding Agents Course",
+    desc: "Complete course on Claude Code and coding agents for AI-assisted software development.",
+  },
+  {
+    id: 30,
+    category: "certification",
+    year: "Udemy (Nov 2026)",
+    title: "AI Builder: Create Agents, Voice Agents & Automations in n8n",
+    desc: "Building AI agents, voice agents, and workflow automations with n8n.",
+  },
   {
     id: 17,
     category: "certification",

@@ -99,7 +99,7 @@ const Resume = () => {
             <div className="resume-section certifications">
               <div className="heading">
                 <h4>2026</h4>
-                <h1>AI Certifications</h1>
+                <h1>Certifications</h1>
               </div>
               <div className="content">
                 {ResumeApi.map((val) => {
